@@ -1,0 +1,18 @@
+VANLYN3D - BUILD APK WITH GITHUB ACTIONS
+
+1. Sign in to GitHub and create a NEW repository (Public or Private).
+2. Upload the CONTENTS of this folder to the repository root. The .github folder is important.
+   The root should show: .github/, app/, build.gradle, settings.gradle, gradle.properties.
+3. Open the repository's Actions tab.
+4. Select "Build Vanlyn3D Android APK" on the left.
+5. Press "Run workflow" (or wait for the first push build to finish).
+6. Open the completed workflow run. Under Artifacts, download "Vanlyn3D-debug-apk".
+7. Extract the downloaded artifact ZIP. It contains app-debug.apk.
+8. Transfer app-debug.apk to your Android phone and install it. Android may ask you to allow
+   installation from the browser or file manager you used.
+
+NOTES
+- This workflow builds a DEBUG APK for testing and direct installation. It is not a signed
+  release APK for Google Play.
+- The project uses Android Gradle Plugin 8.7.3, Gradle 8.9, JDK 17, and Android SDK 35.
+- Do not rename or move the .github/workflows/build-apk.yml file.
